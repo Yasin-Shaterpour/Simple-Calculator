@@ -10,8 +10,6 @@ A simple and responsive calculator built using HTML, CSS, and JavaScript.
 - Keyboard-friendly logic
 - Fast and lightweight (No frameworks)
 
-## 🛠️ Technologies Used
-
 
 ## 🚀 Getting Started
 

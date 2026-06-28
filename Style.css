@@ -1,0 +1,109 @@
+:root{
+  --background-color :#1a1a1a; 
+  --main-color : #2F3332;
+  --text-color : #fcfcfc;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: var(--background-color);
+  flex-direction: column;
+  color: var(--text-color);
+}
+.BodyOfCalculator {
+  padding: 20px;
+  border-radius: 10px;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+
+}
+button{
+  box-sizing: border-box;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Open Sans';
+  -webkit-appearance: none;
+  padding: 25px;
+  color: var(--text-color);
+  font-size: 1em;
+  cursor: pointer;
+  width: 70px;
+  background-color: var(--main-color) ;
+  border: none;
+  outline: none;
+  border-radius: 50%;
+  margin: 0.2em;
+  color: var(--text-color);
+}
+.First-row button{
+  background: #c60909;
+  color: var(--text-color);
+}
+.First-row{
+  margin-bottom: 10px;
+}
+input{
+  box-sizing: border-box;
+  -webkit-appearance: none;
+  padding: 25px;
+  color: rgb(255, 255, 255);
+  font-size: 1em;
+  border: none;
+  outline: none;
+  border-radius: 100px;
+  margin: 0.2em;
+  background-color: var(--main-color);
+  width: 240px;
+  color: var(--text-color);
+}
+
+.theme-toggle {
+  position: fixed;
+  top: 25px;
+  left: 25px;
+  width: 60px;
+  height: 60px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--main-color);
+  transition: all .3s;
+  animation: anim 350ms ease-in-out forwards;
+  
+}
+.theme-toggle img {
+  width: 50px;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1) ;
+}
+
+.theme-toggle:active {
+  transform: scale(.95);
+}
+
+.icon {
+  transition: .35s;
+}
+.active{
+  animation: anim 350ms ease-in-out forwards;
+}
+
+@keyframes anim {
+  0%{
+opacity: 0;
+  }
+  100%{
+    opacity: 1;
+  }
+
+}

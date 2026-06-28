@@ -28,7 +28,7 @@ git clone https://github.com/your-username/calculator-app.git
 ## 📁 Project Structure
 
 ```
-calculator-app/
+Simple-Calculator/
 │
 ├── index.html
 ├── style.css
